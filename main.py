@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One line: the funniest excuse Santa can give for a late Christmas delivery."""
+"""Santa's late delivery excuse, in one line, at the door with the parcel."""
 import os
 
 ENTRY = "Sorry I am late, your chimney had a 'back in five minutes' sign and the reindeer union made me respect it."
